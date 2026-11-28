@@ -1,0 +1,7 @@
+.superpowers/
+/docs/
+.worktrees/
+node_modules/
+dist/
+.DS_Store
+*.bak

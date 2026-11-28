@@ -1,0 +1,64 @@
+# Licença do AcolhIA — Uso Gratuito Educacional / Venda Proibida
+
+## Resumo em linguagem simples (não substitui o texto completo abaixo)
+
+- **Você PODE (gratuitamente):** usar o AcolhIA em escolas públicas, escolas privadas sem revenda da ferramenta, salas de AEE, pesquisa acadêmica e uso pessoal; estudar, adaptar para sua realidade pedagógica e compartilhar gratuitamente mantendo os créditos ao autor original (Rafael H. Aguiar).
+- **Você NÃO PODE:** vender o AcolhIA, cobrar pelo acesso ou instalação dele como produto/serviço comercial, incorporá-lo em plataformas pagas/SaaS ou comercializar versões modificadas.
+
+---
+
+## 1. Código-fonte (`src/`, `scripts/`, `tests/`, instaladores e manifestos)
+
+**PolyForm Noncommercial License 1.0.0**
+Copyright (c) 2026 Rafael H. Aguiar (https://github.com/rafaelhaguiar/AcolhIA)
+
+### Acceptance
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+### Copyright License
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose. However, you may only distribute the software according to Distribution License and make changes or new works based on the software according to Changes and New Works License.
+
+### Distribution License
+The licensor grants you an additional copyright license to distribute copies of the software. Your license to distribute covers distributing the software with changes and new works permitted under Changes and New Works License.
+
+### Notices
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.
+
+### Changes and New Works License
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+### Patent License
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+### Noncommercial Purposes
+Any noncommercial purpose is a permitted purpose.
+
+### Personal Uses
+Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+
+### Noncommercial Organizations
+Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding, **provided that the software is NOT sold, resold, sublicensed for a fee, or offered as a paid commercial product or paid SaaS service**.
+
+### Commercial Prohibition (Venda Proibida)
+You may NOT sell the software, charge fees for access to the software, bundle it inside a paid product or paid subscription service, or use it to generate direct commercial revenue without prior written authorization from the copyright holder.
+
+### Fair Use
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+### No Other Rights
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else. These terms do not imply any other licenses.
+
+### No Liability
+As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.
+
+---
+
+## 2. Conteúdo Pedagógico, Guias, Skills e Documentação (`content/`, `pacote-web/`, `README.md`)
+
+Licenciado sob **Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0)** — https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
+
+- **Atribuição (BY):** mantenha os créditos ao projeto **AcolhIA** (Rafael H. Aguiar — https://github.com/rafaelhaguiar/AcolhIA).
+- **NãoComercial (NC):** **é estritamente proibida a venda ou exploração comercial** deste material ou de derivados.
+- **CompartilhaIgual (SA):** se você adaptar os guias ou skills e redistribuir, deve fazê-lo sob esta mesma licença não comercial.
+
+Required Notice: AcolhIA — Copyright (c) 2026 Rafael H. Aguiar (https://github.com/rafaelhaguiar/AcolhIA). Uso gratuito educacional; venda proibida.

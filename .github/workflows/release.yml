@@ -1,0 +1,36 @@
+name: Release — Pacotes Prontos do AcolhIA
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar, compilar, empacotar e testar
+        run: |
+          npm ci
+          npm run build
+          npm run pack:all
+          npm test
+
+      - name: Publicar Release com pacote-web.zip pronto
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/pacote-web.zip
+          generate_release_notes: true

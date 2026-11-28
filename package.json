@@ -1,0 +1,52 @@
+{
+  "name": "acolhia-plugin",
+  "version": "1.0.0",
+  "description": "AcolhIA — Plugin aberto e não comercial (Agent Plugin) para assistentes de IA de apoio ao trabalho docente na Educação Especial Inclusiva",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Rafael H. Aguiar",
+    "url": "https://www.linkedin.com/in/rafael-h-aguiar/"
+  },
+  "homepage": "https://github.com/rafaelhaguiar/AcolhIA",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rafaelhaguiar/AcolhIA.git"
+  },
+  "type": "module",
+  "bin": {
+    "acolhia-mcp": "./dist/mcp/stdio.js"
+  },
+  "files": [
+    "dist/",
+    "content/",
+    "skills/",
+    "rules/",
+    "assets/",
+    "plugin.json",
+    ".mcp.json",
+    ".claude-plugin/",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "pack:all": "node scripts/build-packages.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "docx": "^9.5.0",
+    "jszip": "^3.10.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.8"
+  }
+}

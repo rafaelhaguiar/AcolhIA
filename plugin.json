@@ -1,0 +1,15 @@
+{
+  "name": "acolhia",
+  "displayName": "AcolhIA — Educação Especial Inclusiva",
+  "version": "1.0.0",
+  "description": "AcolhIA: plugin aberto e não comercial para assistentes de IA de apoio ao planejamento docente na Educação Especial Inclusiva (Baús Pedagógicos, perfis sem laudo, DUA + 8 paradigmas). Não substitui revisão por profissional qualificado.",
+  "logo": "assets/logo.svg",
+  "author": "Rafael H. Aguiar",
+  "homepage": "https://github.com/rafaelhaguiar/AcolhIA",
+  "repository": "https://github.com/rafaelhaguiar/AcolhIA",
+  "suggestedPrompts": [
+    "Quero fazer o tutorial guiado",
+    "Adapta uma atividade para a minha turma validando no meu Baú Pedagógico",
+    "Quero registrar o retorno de 1 minuto da aula de hoje e ver o que está funcionando"
+  ]
+}

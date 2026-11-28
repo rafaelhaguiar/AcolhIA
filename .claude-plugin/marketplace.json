@@ -1,0 +1,20 @@
+{
+  "name": "acolhia-marketplace",
+  "owner": {
+    "name": "Rafael H. Aguiar",
+    "url": "https://www.linkedin.com/in/rafael-h-aguiar/"
+  },
+  "metadata": {
+    "description": "Catálogo oficial do AcolhIA — Plugin aberto e não comercial para assistentes de IA de apoio à Educação Especial Inclusiva."
+  },
+  "plugins": [
+    {
+      "name": "acolhia",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "AcolhIA: plugin aberto e não comercial para assistentes de IA de apoio docente na Educação Especial Inclusiva (6 habilidades, regras ético-legais e servidor MCP local). Não substitui revisão por profissional qualificado.",
+      "license": "PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-SA-4.0",
+      "homepage": "https://github.com/rafaelhaguiar/AcolhIA"
+    }
+  ]
+}
